@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "The GPS Has No Idea Where You Are"](https://make
 
 ## The entry
 
-> In 500 metres, turn left onto a road with no name — I lost the map an hour ago, but I never lost my tone of voice.
+> You have passed the same petrol station twice, so in 200 metres I am sending you down a road I have never heard of.
 
-The joke is the machine's cheerful confidence: the unit has lost the map entirely, yet it keeps issuing instructions in its calm, helpful register — and it is proudest of the one thing it never lost, its tone of voice.
+The joke is the machine's cheerful confidence: the unit has watched you circle the same petrol station twice and, rather than admit it is lost, calmly escalates — routing you down a road it has never even heard of, as if that were the plan all along.
 
 ## How it works
 

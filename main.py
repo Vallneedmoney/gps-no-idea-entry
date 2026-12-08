@@ -8,14 +8,15 @@ to /output/entry.txt. Standard library only; fully deterministic.
 import os
 
 ENTRY = (
-    "In 500 metres, turn left onto a road with no name \u2014 "
-    "I lost the map an hour ago, but I never lost my tone of voice."
+    "You have passed the same petrol station twice, so in 200 metres "
+    "I am sending you down a road I have never heard of."
 )
 
 
 def main() -> None:
-    # One line, one voice: the unit keeps its calm register even after
-    # admitting it lost the map. That contrast is the whole joke.
+    # One line, one voice: the unit watches you circle the same petrol
+    # station twice, then calmly escalates to a road it has never heard
+    # of. That confident escalation is the whole joke.
     text = ENTRY.strip()
     assert 1 <= len(text.encode("utf-8")) <= 200, "entry out of gate range"
     assert "\n" not in text, "entry must be a single line"
